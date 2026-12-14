@@ -1,0 +1,21 @@
+{
+ "format": 1,
+ "asof": "2026-12",
+ "made": "2026-12-14",
+ "file": "routes-9232b8b2.json.gz",
+ "bytes": 2689162,
+ "raw_bytes": 8425005,
+ "sha256": "9232b8b2ab3979def78c704fb9b0b8b8fd10827defcf1a3aa1b4f98d9e14cc88",
+ "routes": 5265,
+ "stops": 67331,
+ "sources": [
+  {
+   "id": "osm",
+   "asof": "2026-12-13"
+  },
+  {
+   "id": "gg",
+   "asof": "2023-09-25"
+  }
+ ]
+}
