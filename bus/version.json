@@ -1,21 +1,25 @@
 {
  "format": 1,
  "asof": "2026-12",
- "made": "2026-12-14",
- "file": "routes-9232b8b2.json.gz",
- "bytes": 2689162,
- "raw_bytes": 8425005,
- "sha256": "9232b8b2ab3979def78c704fb9b0b8b8fd10827defcf1a3aa1b4f98d9e14cc88",
- "routes": 5265,
- "stops": 67331,
+ "made": "2026-12-20",
+ "file": "routes-3264f3ec.json.gz",
+ "bytes": 7500184,
+ "raw_bytes": 25232962,
+ "sha256": "3264f3ecdd0ed90c191eafc1f45539dada6cd5267dbd45743aee91ee047ac029",
+ "routes": 16748,
+ "stops": 219097,
  "sources": [
   {
    "id": "osm",
-   "asof": "2026-12-13"
+   "asof": "2026-12-18"
   },
   {
    "id": "gg",
    "asof": "2023-09-25"
+  },
+  {
+   "id": "tago",
+   "asof": "2026-12"
   }
  ]
 }
